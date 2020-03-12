@@ -9,14 +9,11 @@ Start by familiarizing yourself with PE-sieve by reading the [PE-sieve's Wiki](h
 
 Download
 -
-### Stable builds
-The recommended, **stable** releases are available here:
-+   https://github.com/hasherezade/hollows_hunter/releases
+📦 ⚙️ You can download **the latest stable version** from [releases](https://github.com/hasherezade/hollows_hunter/releases). You can also find it [i.e. at Chocolatey](https://github.com/hasherezade/pe-sieve/wiki/References#chocolatey).
 
-You can also fetch them from [Chocolatey](https://chocolatey.org/packages/hollowshunter)
+🧪 Fresh **test builds** (ahead of the official release) can be downloaded from the [AppVeyor build server](https://ci.appveyor.com/project/hasherezade/hollows-hunter). They are created on each commit to the master branch. You can download them by clicking on the build version, then choosing the tab `Artifacts`. WARNING: those builds may be unstable.
 
-### Testing/unstable builds
-If you want to **test** the latest build (created on every commit to master), it can be downloaded from [AppVeyor server](https://ci.appveyor.com/project/hasherezade/hollows-hunter): selecting the chosen build and going to the "Artifacts" tab.
+🚧 If you want to build it by yourself from the sources, follow this [small guide](https://github.com/hasherezade/pe-sieve/wiki/2.-How-to-build).
 
-Please keep in mind that those builds contain a work in progress, and they may not be reliable!
+
 
