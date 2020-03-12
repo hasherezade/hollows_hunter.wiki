@@ -1,0 +1,1 @@
+[HollowsHunter Wiki](https://github.com/hasherezade/hollows_hunter/wiki), by [hasherezade](https://hasherezade.github.io/)
