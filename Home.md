@@ -37,7 +37,7 @@ In contrast to PE-sive, where only one process can be selected, HollowsHunter al
 + `hollows_hunter.exe /pname svchost.exe;explorer.exe` - will scan only processes named `svchost.exe` and `explorer.exe`
 + `hollows_hunter.exe /pid 456;123` - will scan only processes with PIDs 456 and 123
 
-### Directories
+### Output directories
 
 In both, PE-sieve and HollowsHunter, you can specify the output directory where the dumps will be saved by using a `/dir` parameter.
 
