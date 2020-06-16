@@ -32,8 +32,17 @@ PID can be supplied as a decimal or hexadecimal number.
 
 In contrast to PE-sive, where only one process can be selected, HollowsHunter allows to supply a list. Both, `/pname` and `/pid` can let us supply multiple elements, separated by `;`.
 
-
 *Example:*
 
 + `hollows_hunter.exe /pname svchost.exe;explorer.exe` - will scan only processes named `svchost.exe` and `explorer.exe`
 + `hollows_hunter.exe /pid 456;123` - will scan only processes with PIDs 456 and 123
+
+### Directories
+
+In both, PE-sieve and HollowsHunter, you can specify the output directory where the dumps will be saved by using a `/dir` parameter.
+
+Additionally, HollowsHunter offers a `/uniqd` parameter - to create a unique, timestamped directory on each scan, so that the content of the previous dump will not get overwritten.
+
+### Continuous scan
+
+Sometimes a single scan is not enough, and rather than this we wants HollowsHunter to run in a loop. You can do it by using `/loop` parameter.
