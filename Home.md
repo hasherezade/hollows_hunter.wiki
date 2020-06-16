@@ -1,5 +1,4 @@
-Welcome to the Hollows Hunter's wiki!
--
+## Welcome to the Hollows Hunter's wiki!
 
 Hollows Hunter allows you to scan your full system, searching for potentially malicious implants, and extract them for further analysis.
 
@@ -7,13 +6,26 @@ It is an application based on [PE-sieve](https://github.com/hasherezade/pe-sieve
 
 Start by familiarizing yourself with **PE-sieve's features** by reading the [PE-sieve's Wiki](https://github.com/hasherezade/pe-sieve/wiki).
 
-Download
--
+## Download
+
 📦 ⚙️ You can download **the latest stable version** from [releases](https://github.com/hasherezade/hollows_hunter/releases). You can also find it [i.e. at Chocolatey](https://github.com/hasherezade/pe-sieve/wiki/References#chocolatey).
 
 🧪 Fresh **test builds** (ahead of the official release) can be downloaded from the [AppVeyor build server](https://ci.appveyor.com/project/hasherezade/hollows-hunter). They are created on each commit to the master branch. You can download them by clicking on the build version, then choosing the tab `Artifacts`. WARNING: those builds may be unstable.
 
 🚧 If you want to build it by yourself from the sources, follow this [small guide](https://github.com/hasherezade/pe-sieve/wiki/2.-How-to-build).
 
+## Hollows Hunter's features
 
+Hollows Hunter gives you access to all the PE-sieve features, so the list of features from [PE-sieve wiki](https://github.com/hasherezade/pe-sieve/wiki) is relevant.
 
+In contrast to PE-sieve, HollowsHunter scan multiple processes, one by one.
+
+In order to avoid noise, one of the default PE-sieve features (scanning for code patches and hooks) is not default in HollowsHunter. It can be enabled by a `/hooks` parameter.
+
+### Selecting processes to scan
+
+By default HollowsHunter scans all accessible processes. However, we can make the scan more focused, and select only processes of our interest. There are two criteria by which we can do the selection:
++ by name (parameter `/pname`)
++ by PID (parameter `/pid`)
+
+In contrast to PE-sive, where only one process can be selected, HollowsHunter allows to supply a list. Both, `/pname` and `/pid` can let us supply multiple elements, separated by `;`.
