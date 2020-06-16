@@ -51,3 +51,12 @@ Sometimes a single scan is not enough, and rather than this we want HollowsHunte
 You can do it by using `/loop` parameter. Keep it mind that scanning all the processes in a loop can be processor-consuming. So, it is recommended to use it occasionally, and only for selected processes.
 
 This feature can be useful i.e. when we are unpacking a malware, and we expect that at some point it will make an injection to a process with a particular name. Scanning in a loop can help us to capture this moment.
+
+### Killing or suspending detected processes
+
+After the suspicious processes are detected and reported, we may choose to do something about them. There are two options:
+
++ `/suspend` - suspend the process
++ `/kill` - kill the process
+
+Keep in mind that the detected processes are not necessarily malicious, so it should be used with care.
