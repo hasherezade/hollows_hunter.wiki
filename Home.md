@@ -28,4 +28,12 @@ By default HollowsHunter scans all accessible processes. However, we can make th
 + by name (parameter `/pname`)
 + by PID (parameter `/pid`)
 
+PID can be supplied as a decimal or hexadecimal number.
+
 In contrast to PE-sive, where only one process can be selected, HollowsHunter allows to supply a list. Both, `/pname` and `/pid` can let us supply multiple elements, separated by `;`.
+
+
+*Example:*
+
++ `hollows_hunter.exe /pname svchost.exe;explorer.exe` - will scan only processes named `svchost.exe` and `explorer.exe`
++ `hollows_hunter.exe /pid 456;123` - will scan only processes with PIDs 456 and 123
