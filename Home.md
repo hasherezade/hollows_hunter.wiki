@@ -39,9 +39,11 @@ In contrast to PE-sive, where only one process can be selected, HollowsHunter al
 
 ### Output directories
 
-In both, PE-sieve and HollowsHunter, you can specify the output directory where the dumps will be saved by using a `/dir` parameter.
+In both, PE-sieve and HollowsHunter, you can specify the output directory where the dumps will be saved by using a `/dir` parameter. If it is not selected, the output will be saved in the current directory where the application was run.
 
 Additionally, HollowsHunter offers a `/uniqd` parameter - to create a unique, timestamped directory on each scan, so that the content of the previous dump will not get overwritten.
+
+If you use both `/dir <out_dir>` and `/uniqd` parameters, than the `<out_dir>` will be used as a root directory, where the unique directory with dumps will be created.
 
 ### Continuous scan
 
