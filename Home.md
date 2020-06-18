@@ -61,4 +61,4 @@ After the suspicious processes are detected and reported, we may choose to do so
 + `/suspend` - suspend the process
 + `/kill` - kill the process
 
-Keep in mind that the detected processes are not necessarily malicious, so it should be used with care.
+Keep in mind that the detected processes are not necessarily malicious ([read why](https://github.com/hasherezade/pe-sieve/wiki/1.-FAQ#pe-sieve-gives-me-a-lot-of-false-positives-why)) , so it should be used with care.
