@@ -8,6 +8,10 @@ Start by familiarizing yourself with **PE-sieve's features** by reading the [PE-
 
 ❓ [FAQ - Frequently Asked Questions](https://github.com/hasherezade/pe-sieve/wiki/1.-FAQ)
 
+Documentation of the Hollows Hunter code:
+
+📚 [Docs](https://hasherezade.github.io/hollows_hunter/)
+
 ## Download
 
 📦 ⚙️ You can download **the latest stable version** from [releases](https://github.com/hasherezade/hollows_hunter/releases). You can also find it [i.e. at Chocolatey](https://github.com/hasherezade/pe-sieve/wiki/References#chocolatey).
