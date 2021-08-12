@@ -36,7 +36,7 @@ In order to avoid noise, one of the default PE-sieve features **(scanning for co
 By default HollowsHunter scans all accessible processes. However, we can make the scan more focused, and select only processes of our interest. There are few criteria by which we can do the selection:
 + by name (parameter `/pname`)
 + by PID (parameter `/pid`)
-+ by the time of process creation (parameter `/ptimes`)
++ by the time of process creation (parameter `/ptimes`) - relative to the start of HollowsHunter
 
 PID can be supplied as a decimal or hexadecimal number.
 
