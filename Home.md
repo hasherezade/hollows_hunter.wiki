@@ -20,7 +20,10 @@ Documentation of the Hollows Hunter code:
 
 🚧 If you want to build it by yourself from the sources, follow this [small guide](https://github.com/hasherezade/pe-sieve/wiki/2.-How-to-build).
 
-## Hollows Hunter's features
+
+## Features
+
+### Hollows Hunter vs PE-sieve
 
 Hollows Hunter gives you access to all the PE-sieve features, so the list of features from [PE-sieve wiki](https://github.com/hasherezade/pe-sieve/wiki) is relevant.
 
