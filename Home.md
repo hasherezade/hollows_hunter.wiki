@@ -26,7 +26,7 @@ Hollows Hunter gives you access to all the PE-sieve features, so the list of fea
 
 In contrast to PE-sieve, HollowsHunter scan multiple processes, one by one.
 
-In order to avoid noise, one of the default PE-sieve features (scanning for code patches and hooks) is not default in HollowsHunter. It can be enabled by a `/hooks` parameter.
+In order to avoid noise, one of the default PE-sieve features **(scanning for code patches and hooks) is not default in HollowsHunter. It can be enabled by a `/hooks` parameter.**
 
 ### Selecting processes to scan
 
