@@ -62,7 +62,7 @@ You can do it by using `/loop` parameter. Keep it mind that scanning all the pro
 
 This feature can be useful i.e. when we are unpacking a malware, and we expect that at some point it will make an injection to a process with a particular name. Scanning in a loop can help us to capture this moment.
 
-### Running in ETW mode
+### Running as ETW listener
 
 You can deploy Hollows Hunter as an ETW listener, using the argument `/etw`. Keep in mind, that it works only for the 64-bit version of the scanner, and needs to be deployed as an Administrator.
 
